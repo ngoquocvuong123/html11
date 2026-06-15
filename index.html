@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<!-- MINI-PROJECT: Mini-project 2: HTML Head Checklist -->
+<!-- Yêu cầu: Tạo repo có trang hướng dẫn cấu hình head: charset, viewport, title, link CSS, script JS, bình luận và thụt dòng -->
+<!-- Yêu cầu bắt buộc bổ sung: Bắt buộc bổ sung ảnh chụp thiết kế UI các page, phân vùng file HTML theo ảnh thiết kế, tổ chức dự án bài bản trên GitHub cá nhân và bật GitHub Pages để mở khóa bài tiếp theo -->
+<html lang="vi">
+  <head>
+    <!-- 1. Charset: Khai báo bộ mã ký tự UTF-8 -->
+    <meta charset="UTF-8" />
+
+    <!-- 2. Viewport: Tối ưu hiển thị trên thiết bị di động -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- 3. Title: Tiêu đề trang web -->
+    <title>HTML Head Checklist – Hướng dẫn cấu hình thẻ head</title>
+
+    <!-- 4. Meta Description: Mô tả trang cho SEO -->
+    <meta
+      name="description"
+      content="Hướng dẫn chi tiết cách cấu hình thẻ head trong HTML: charset, viewport, title, link CSS, script JS và các thẻ meta quan trọng."
+    />
+
+    <!-- 5. Link CSS: Liên kết file CSS ngoài -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- 6. Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+  </head>
+
+  <body>
+    <!-- ===== HEADER / NAVIGATION ===== -->
+    <header class="site-header">
+      <div class="container">
+        <div class="logo">
+          <span class="logo-icon">📋</span>
+          <span class="logo-text">HTML Head Checklist</span>
+        </div>
+        <nav class="main-nav">
+          <a href="#charset">Charset</a>
+          <a href="#viewport">Viewport</a>
+          <a href="#title">Title</a>
+          <a href="#css">CSS</a>
+          <a href="#js">JS</a>
+          <a href="#meta">Meta</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero">
+      <div class="container">
+        <h1 class="hero-title">Cấu hình <span class="highlight">&lt;head&gt;</span> chuẩn mực</h1>
+        <p class="hero-sub">
+          Checklist đầy đủ các thẻ cần thiết trong phần <code>&lt;head&gt;</code> của một trang HTML.
+          Từ charset, viewport đến CSS và JS – hiểu đúng, làm đúng.
+        </p>
+        <div class="hero-badge-group">
+          <span class="badge">6 mục cần biết</span>
+          <span class="badge badge-outline">Dành cho người mới</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CHECKLIST SECTION ===== -->
+    <main class="checklist-section">
+      <div class="container">
+
+        <!-- 1. CHARSET -->
+        <article class="card" id="charset">
+          <div class="card-number">01</div>
+          <div class="card-content">
+            <h2 class="card-title">Charset – Bộ mã ký tự</h2>
+            <p class="card-desc">
+              Khai báo charset giúp trình duyệt hiểu cách giải mã nội dung văn bản.
+              <strong>UTF-8</strong> là lựa chọn chuẩn vì hỗ trợ toàn bộ ký tự Unicode bao gồm tiếng Việt.
+            </p>
+            <pre class="code-block"><code>&lt;meta charset="UTF-8" /&gt;</code></pre>
+            <div class="tip">⚠️ Luôn đặt thẻ này <strong>đầu tiên</strong> trong <code>&lt;head&gt;</code>, trước mọi thẻ khác.</div>
+          </div>
+        </article>
+
+        <!-- 2. VIEWPORT -->
+        <article class="card" id="viewport">
+          <div class="card-number">02</div>
+          <div class="card-content">
+            <h2 class="card-title">Viewport – Hiển thị responsive</h2>
+            <p class="card-desc">
+              Thẻ viewport kiểm soát cách trang web hiển thị trên thiết bị di động.
+              Thiếu thẻ này, trang sẽ bị thu nhỏ và khó đọc trên điện thoại.
+            </p>
+            <pre class="code-block"><code>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;</code></pre>
+            <div class="tip">💡 <code>width=device-width</code>: chiều rộng bằng màn hình thiết bị. <code>initial-scale=1.0</code>: zoom mặc định là 100%.</div>
+          </div>
+        </article>
+
+        <!-- 3. TITLE -->
+        <article class="card" id="title">
+          <div class="card-number">03</div>
+          <div class="card-content">
+            <h2 class="card-title">Title – Tiêu đề trang</h2>
+            <p class="card-desc">
+              Thẻ <code>&lt;title&gt;</code> hiển thị tên trang trên tab trình duyệt và kết quả Google.
+              Đây là yếu tố SEO quan trọng nhất trong phần head.
+            </p>
+            <pre class="code-block"><code>&lt;title&gt;Tên trang – Mô tả ngắn gọn&lt;/title&gt;</code></pre>
+            <div class="tip">📏 Độ dài lý tưởng: <strong>50–60 ký tự</strong>. Dài hơn sẽ bị cắt bớt trên Google.</div>
+          </div>
+        </article>
+
+        <!-- 4. LINK CSS -->
+        <article class="card" id="css">
+          <div class="card-number">04</div>
+          <div class="card-content">
+            <h2 class="card-title">Link CSS – Liên kết stylesheet</h2>
+            <p class="card-desc">
+              Dùng thẻ <code>&lt;link&gt;</code> để liên kết file CSS ngoài. Tách CSS ra file riêng
+              giúp tái sử dụng style và dễ bảo trì hơn.
+            </p>
+            <pre class="code-block"><code>&lt;link rel="stylesheet" href="css/style.css" /&gt;</code></pre>
+            <div class="tip">🗂️ Đặt file CSS trong thư mục <code>css/</code> để tổ chức dự án rõ ràng.</div>
+          </div>
+        </article>
+
+        <!-- 5. SCRIPT JS -->
+        <article class="card" id="js">
+          <div class="card-number">05</div>
+          <div class="card-content">
+            <h2 class="card-title">Script JS – Liên kết JavaScript</h2>
+            <p class="card-desc">
+              Thẻ <code>&lt;script&gt;</code> dùng để nhúng hoặc liên kết file JavaScript.
+              Nên đặt ở cuối <code>&lt;body&gt;</code> hoặc dùng thuộc tính <code>defer</code> để tránh block render.
+            </p>
+            <pre class="code-block"><code>&lt;!-- Cách 1: Đặt cuối body --&gt;
+&lt;script src="js/script.js"&gt;&lt;/script&gt;
+
+&lt;!-- Cách 2: Dùng defer trong head --&gt;
+&lt;script src="js/script.js" defer&gt;&lt;/script&gt;</code></pre>
+            <div class="tip">⚡ Dùng <code>defer</code>: script tải song song nhưng chạy sau khi HTML parse xong.</div>
+          </div>
+        </article>
+
+        <!-- 6. META TAGS -->
+        <article class="card" id="meta">
+          <div class="card-number">06</div>
+          <div class="card-content">
+            <h2 class="card-title">Meta Tags – Thông tin bổ sung</h2>
+            <p class="card-desc">
+              Các thẻ meta khác cung cấp thông tin cho trình duyệt, công cụ tìm kiếm và mạng xã hội.
+            </p>
+            <pre class="code-block"><code>&lt;!-- Mô tả trang cho SEO --&gt;
+&lt;meta name="description" content="Mô tả trang tối đa 160 ký tự" /&gt;
+
+&lt;!-- Tác giả --&gt;
+&lt;meta name="author" content="Tên tác giả" /&gt;
+
+&lt;!-- Open Graph cho mạng xã hội --&gt;
+&lt;meta property="og:title" content="Tiêu đề khi share" /&gt;
+&lt;meta property="og:image" content="assets/og-image.png" /&gt;</code></pre>
+            <div class="tip">🔗 Open Graph giúp link chia sẻ lên Facebook, Zalo hiển thị đẹp hơn.</div>
+          </div>
+        </article>
+
+      </div>
+    </main>
+
+    <!-- ===== SUMMARY SECTION ===== -->
+    <section class="summary-section">
+      <div class="container">
+        <h2 class="summary-title">Template head đầy đủ</h2>
+        <p class="summary-sub">Copy đoạn code này và dùng cho mọi dự án HTML của bạn:</p>
+        <pre class="code-block code-full"><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="vi"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8" /&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;
+    &lt;title&gt;Tiêu đề trang&lt;/title&gt;
+    &lt;meta name="description" content="Mô tả trang" /&gt;
+    &lt;link rel="stylesheet" href="css/style.css" /&gt;
+    &lt;script src="js/script.js" defer&gt;&lt;/script&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;!-- Nội dung trang --&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+      <div class="container">
+        <p>Mini-project 2 · HTML Head Checklist · Được tổ chức trên <a href="https://github.com" target="_blank">GitHub</a></p>
+      </div>
+    </footer>
+
+    <!-- 7. Script JS: Liên kết file JS ngoài, đặt cuối body -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
